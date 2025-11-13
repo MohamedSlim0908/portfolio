@@ -12,36 +12,32 @@
     <script src="https://kit.fontawesome.com/450cb02be2.js" crossorigin="anonymous"></script>
 </head>
 
-<div id="info-card-experiences">
-    <div class="card-content experience-content">
-        <div class="card-header">
-            <h2 id="card-title"></h2>
-            <p id="card-date" class="date-range"></p>
-        </div>
-        <p id="card-company" class="company-name"></p>
-        <p id="card-description" class="description"></p>
-    </div>
-</div>
-
-<div id="info-card-projects">
-    <div class="card-content project-content">
-        
-        <h2 id="project-title" class="project-title"></h2>
-        <img id="project-image" class="project-image" src="" alt="Project Screenshot">
-
-        <p id="project-skills" class="project-skills"></p>
-        <p id="project-description" class="description"></p>
-
-        <div class="social-icons">
-            <a id="project-link" class="icon-link" href="#" target="_blank">
-                <i class="bx bxl-github"></i>
-            </a>
-        </div>
-
-    </div>
-</div>
-
 <body>
+    <!-- Modales pour afficher les détails -->
+    <div id="info-card-experiences">
+        <div class="card-content experience-content">
+            <div class="card-header">
+                <h2 id="card-title"></h2>
+                <p id="card-date" class="date-range"></p>
+            </div>
+            <p id="card-company" class="company-name"></p>
+            <p id="card-description" class="description"></p>
+        </div>
+    </div>
+
+    <div id="info-card-projects">
+        <div class="card-content project-content">
+            <h2 id="project-title" class="project-title"></h2>
+            <img id="project-image" class="project-image" src="" alt="Project Screenshot">
+            <p id="project-skills" class="project-skills"></p>
+            <p id="project-description" class="description"></p>
+            <div class="social-icons">
+                <a id="project-link" class="icon-link" href="#" target="_blank">
+                    <i class="bx bxl-github"></i>
+                </a>
+            </div>
+        </div>
+    </div>
 
     <nav id="navbar">
         <div class="container">
@@ -71,7 +67,7 @@
 
     <div id="about">
         <div class="container">
-            <div class ='row'>
+            <div class="row">
                 <div class="column1">
                     <img src="image/aboutme.png">
                 </div>
@@ -168,8 +164,6 @@
                         <a href="javascript:void(0)" class="project-card" data-id="proj4"><i class="fa-solid fa-arrow-up-right-from-square fa-beat-fade"></i></a>
                     </div>
                 </div>
-
-                       
             </div>
             <a href="javascript:void(0)" class="btn" id="see-more-btn">See More</a>
         </div>
@@ -198,131 +192,87 @@
             </div>
         </div>
     </div>
-        
 
-<script>
-    var sideMenu = document.getElementById('side-menu')
+    <!-- Scripts JavaScript -->
+    <script>
+        // Menu mobile
+        const sideMenu = document.getElementById('side-menu');
 
-    function openmenu(){
-        sideMenu.style.right = 0
-    }
+        function openmenu() {
+            sideMenu.style.right = '0';
+        }
 
-    function closemenu(){
-        sideMenu.style.right = '-150px'
-    }
-</script>
+        function closemenu() {
+            sideMenu.style.right = '-150px';
+        }
 
-<script>
-    fetch('data/experiences.json')
-        .then(res => res.json())
-        .then(data => {
-        document.querySelectorAll('.experience-card').forEach(card => {
-            card.addEventListener('click', () => {
-                const id = card.dataset.id;
-                const exp = data[id];
+        // Gestion des expériences
+        fetch('data/experiences.json')
+            .then(res => res.json())
+            .then(data => {
+                document.querySelectorAll('.experience-card').forEach(card => {
+                    card.addEventListener('click', () => {
+                        const id = card.dataset.id;
+                        const exp = data[id];
 
-                document.getElementById("card-title").innerText = exp.title;
-                document.getElementById("card-date").innerText = exp.date;
-                document.getElementById("card-company").innerText = exp.company;
-                document.getElementById("card-description").innerHTML = exp.description.replace(/\n/g, '<br>');
-                document.getElementById("info-card-experiences").style.display = "flex";
+                        document.getElementById("card-title").innerText = exp.title;
+                        document.getElementById("card-date").innerText = exp.date;
+                        document.getElementById("card-company").innerText = exp.company;
+                        document.getElementById("card-description").innerHTML = exp.description.replace(/\n/g, '<br>');
+                        document.getElementById("info-card-experiences").style.display = "flex";
+                    });
+                });
             });
+
+        // Fermer la modale d'expérience en cliquant à l'extérieur
+        document.getElementById('info-card-experiences').addEventListener('click', function (event) {
+            const content = this.querySelector('.card-content');
+            if (!content.contains(event.target)) {
+                document.getElementById("info-card-experiences").style.display = "none";
+            }
         });
-        });
 
-    document.getElementById('info-card-experiences').addEventListener('click', function (event) {
-        const content = this.querySelector('.card-content');
-        if (!content.contains(event.target)) {
-            closeCard();
-        }
-    });
+        // Gestion des projets
+        fetch('data/projects.json')
+            .then(res => res.json())
+            .then(data => {
+                document.querySelectorAll('.project-card').forEach(card => {
+                    card.addEventListener('click', () => {
+                        const id = card.dataset.id;
+                        const proj = data[id];
 
-    function closeCard() {
-        document.getElementById("info-card-experiences").style.display = "none";
-    }
-</script>
-
-<script>
-    fetch('data/experiences.json')
-        .then(res => res.json())
-        .then(data => {
-        document.querySelectorAll('.experience-card').forEach(card => {
-            card.addEventListener('click', () => {
-                const id = card.dataset.id;
-                const exp = data[id];
-
-                document.getElementById("card-title").innerText = exp.title;
-                document.getElementById("card-date").innerText = exp.date;
-                document.getElementById("card-company").innerText = exp.company;
-                document.getElementById("card-description").innerHTML = exp.description.replace(/\n/g, '<br>');
-                document.getElementById("info-card-experiences").style.display = "flex";
+                        document.getElementById("project-title").innerText = proj.title;
+                        document.getElementById("project-skills").innerText = proj.skills;
+                        document.getElementById("project-description").innerHTML = proj.description.replace(/\n/g, '<br>');
+                        document.getElementById("project-image").src = proj.image;
+                        document.getElementById("project-image").alt = `${proj.title} screenshot`;
+                        document.getElementById("project-link").href = proj.link;
+                        document.getElementById("info-card-projects").style.display = "flex";
+                    });
+                });
             });
+
+        // Fermer la modale de projet en cliquant à l'extérieur
+        document.getElementById('info-card-projects').addEventListener('click', function (event) {
+            const content = this.querySelector('.project-content');
+            if (!content.contains(event.target)) {
+                document.getElementById("info-card-projects").style.display = "none";
+            }
         });
+
+        // Bouton "See More" / "See Less"
+        document.getElementById('see-more-btn').addEventListener('click', function () {
+            const list = document.getElementById('projects-list');
+            const isExpanded = list.classList.toggle('expanded');
+            this.textContent = isExpanded ? "See Less" : "See More";
         });
 
-    document.getElementById('info-card-experiences').addEventListener('click', function (event) {
-        const content = this.querySelector('.card-content');
-        if (!content.contains(event.target)) {
-            closeCard();
-        }
-    });
-
-    function closeCard() {
-        document.getElementById("info-card-experiences").style.display = "none";
-    }
-</script>
-
-<script>
-    fetch('data/projects.json')
-    .then(res => res.json())
-    .then(data => {
-    document.querySelectorAll('.project-card').forEach(card => {
-        card.addEventListener('click', () => {
-            const id = card.dataset.id;
-            const proj = data[id];
-
-            document.getElementById("project-title").innerText = proj.title;
-            document.getElementById("project-skills").innerText = proj.skills;
-            document.getElementById("project-description").innerHTML = proj.description.replace(/\n/g, '<br>');
-            document.getElementById("project-image").src = proj.image;
-            document.getElementById("project-image").alt = `${proj.title} screenshot`;
-            document.getElementById("project-link").href = proj.link;
-            document.getElementById("info-card-projects").style.display = "flex";
-        });
-    });
-    });
-    document.getElementById('info-card-projects').addEventListener('click', function (event) {
-        const content = this.querySelector('.project-content');
-        if (!content.contains(event.target)) {
-            closeProjectCard();
-        }
-    });
-
-  function closeProjectCard() {
-    document.getElementById("info-card-projects").style.display = "none";
-  }
-</script>
-       
-<script>
-    document.getElementById('see-more-btn').addEventListener('click', function () {
-        const list = document.getElementById('projects-list');
-        const overlay = document.getElementById('blur-overlay');
-
-        const isExpanded = list.classList.toggle('expanded');
-        this.textContent = isExpanded ? "See Less" : "See More";
-    });
-</script>
-
-<script>
-  window.onbeforeunload = () => {
-    for (const form of document.getElementsByTagName('form')) {
-      form.reset();
-    }
-  };
-</script>
-
-
-
-    
+        // Réinitialiser les formulaires avant de quitter la page
+        window.onbeforeunload = () => {
+            for (const form of document.getElementsByTagName('form')) {
+                form.reset();
+            }
+        };
+    </script>
 </body>
 </html>
