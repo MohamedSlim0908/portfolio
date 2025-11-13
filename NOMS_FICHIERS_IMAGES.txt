@@ -1,0 +1,118 @@
+═══════════════════════════════════════════════════════════════
+📸 NOMS EXACTS DES FICHIERS D'IMAGES À UTILISER
+═══════════════════════════════════════════════════════════════
+
+IMPORTANT : Utilisez EXACTEMENT ces noms (respectez la casse et les extensions)
+
+═══════════════════════════════════════════════════════════════
+
+📁 DOSSIER : image/
+
+═══════════════════════════════════════════════════════════════
+
+1. ✅ logo.png
+   ───────────────────────────────────────────────────────────
+   Logo avec initiales MS
+   Format : PNG avec transparence
+   Taille : 200x200px (ou plus grand, sera redimensionné)
+   Emplacement : image/logo.png
+
+═══════════════════════════════════════════════════════════════
+
+2. ✅ aboutme.jpg
+   ───────────────────────────────────────────────────────────
+   Photo de profil professionnelle
+   Format : JPG
+   Taille : 800x800px (ou plus grand)
+   Emplacement : image/aboutme.jpg
+
+═══════════════════════════════════════════════════════════════
+
+3. ✅ black_backgroud.jpg
+   ───────────────────────────────────────────────────────────
+   ⚠️ NOTE : Il y a une faute d'orthographe dans le code 
+   (backgroud au lieu de background), mais utilisez ce nom exact !
+   
+   Image de fond pour le header
+   Format : JPG
+   Taille : 1920x1080px minimum
+   Emplacement : image/black_backgroud.jpg
+
+═══════════════════════════════════════════════════════════════
+
+4. ✅ helpdesk_ai.jpg
+   ───────────────────────────────────────────────────────────
+   Image pour le projet HelpDesk AI
+   Format : JPG
+   Taille : 1200x800px
+   Emplacement : image/helpdesk_ai.jpg
+
+═══════════════════════════════════════════════════════════════
+
+5. ✅ iris_prediction.jpg
+   ───────────────────────────────────────────────────────────
+   Image pour le projet Iris Prediction
+   Format : JPG
+   Taille : 1200x800px
+   Emplacement : image/iris_prediction.jpg
+
+═══════════════════════════════════════════════════════════════
+
+6. ✅ ufood.jpg
+   ───────────────────────────────────────────────────────────
+   Image pour le projet UFood Recipe App
+   Format : JPG
+   Taille : 1200x800px
+   Emplacement : image/ufood.jpg
+
+═══════════════════════════════════════════════════════════════
+
+7. ✅ studytrack.jpg
+   ───────────────────────────────────────────────────────────
+   Image pour le projet StudyTrack Task Manager
+   Format : JPG
+   Taille : 1200x800px
+   Emplacement : image/studytrack.jpg
+
+═══════════════════════════════════════════════════════════════
+
+📋 RÉSUMÉ - LISTE COMPLÈTE
+═══════════════════════════════════════════════════════════════
+
+Voici tous les noms de fichiers à créer :
+
+1. logo.png
+2. aboutme.jpg
+3. black_backgroud.jpg  ⚠️ (avec la faute d'orthographe)
+4. helpdesk_ai.jpg
+5. iris_prediction.jpg
+6. ufood.jpg
+7. studytrack.jpg
+
+═══════════════════════════════════════════════════════════════
+
+✅ VÉRIFICATION
+═══════════════════════════════════════════════════════════════
+
+Après avoir généré et téléchargé vos images :
+
+1. Renommez chaque fichier avec le nom EXACT ci-dessus
+2. Placez TOUS les fichiers dans le dossier : image/
+3. Vérifiez que les extensions sont correctes (.jpg ou .png)
+4. Vérifiez que les noms sont en minuscules (sauf si spécifié)
+
+═══════════════════════════════════════════════════════════════
+
+💡 CONSEIL
+═══════════════════════════════════════════════════════════════
+
+Si vous générez plusieurs versions d'une même image, vous pouvez 
+les nommer temporairement comme :
+- aboutme_v1.jpg
+- aboutme_v2.jpg
+- etc.
+
+Puis renommez la meilleure en : aboutme.jpg
+
+═══════════════════════════════════════════════════════════════
+

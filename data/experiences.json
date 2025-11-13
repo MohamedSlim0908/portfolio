@@ -1,0 +1,20 @@
+{
+  "exp1": {
+    "title": "Administrative Technician",
+    "company": "Retraite Québec",
+    "date": "January 2024 – Present",
+    "description": "• Handle and track client files in a regulated environment, ensuring data quality and traceability.\n• Communicate with clients to resolve complex requests, clarify missing information, and meet strict deadlines.\n• Document internal procedures and maintain clear written notes to support team knowledge sharing."
+  },
+  "exp2": {
+    "title": "Web Developer Intern",
+    "company": "CHC Navigation (GPS & Topography Products)",
+    "date": "Summer 2023 – 2-month internship",
+    "description": "• Assisted in developing a product showcase website for GNSS/GPS and topography equipment.\n• Learned the basics of web development (HTML, CSS, JavaScript) to structure product pages and simple layouts.\n• Collaborated with a senior developer to improve the presentation of product information (images, specs, categories)."
+  },
+  "exp3": {
+    "title": "B.Sc. in Computer Science",
+    "company": "Laval University",
+    "date": "September 2023 – Present",
+    "description": "Relevant coursework: Web Development, Data Structures and Algorithms, Object-Oriented Analysis and Design, Advanced C++, Operating Systems, Theoretical Computer Science, IT Security & Risk, Strategic IT Management, Project Management (Agile/Scrum), Probability & Statistics, Linear Algebra, Mathematics for CS, Logic & Proof Techniques"
+  }
+}

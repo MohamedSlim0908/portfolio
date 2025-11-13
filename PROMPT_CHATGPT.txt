@@ -1,0 +1,106 @@
+═══════════════════════════════════════════════════════════════
+PROMPT OPTIMISÉ POUR CHATGPT / DALL-E / MIDJOURNEY
+═══════════════════════════════════════════════════════════════
+
+Copie-colle ce prompt dans ChatGPT ou un générateur d'images :
+
+───────────────────────────────────────────────────────────────
+
+Je développe un portfolio web professionnel pour un étudiant en informatique. 
+Le site a un thème sombre avec des accents violets (#ae00de) et magenta (#ff00ff), 
+style moderne avec effets glassmorphism.
+
+Génère-moi [NOMBRE] images professionnelles avec ces spécifications :
+
+[COLLER ICI LA DESCRIPTION DE L'IMAGE CI-DESSOUS]
+
+Style global : Fond sombre (noir profond), accents violets et magenta, 
+style moderne tech professionnel, effets de lumière subtils, glassmorphism, 
+dégradés subtils. Haute résolution, net, professionnel.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 1 - Photo de Profil (aboutme.jpg)
+───────────────────────────────────────────────────────────────
+Portrait professionnel moderne d'un jeune homme étudiant en informatique. 
+Fond sombre avec accents violets subtils, éclairage doux professionnel. 
+Style tech/casual professionnel, sourire discret confiant. 
+Légers effets de lumière violette en arrière-plan, particules lumineuses subtiles. 
+Style : Tech, moderne, professionnel mais accessible. 
+Dimensions : 800x800px, haute qualité.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 2 - Fond Header (black_backgroud.jpg)
+───────────────────────────────────────────────────────────────
+Fond abstrait moderne pour header de site portfolio. 
+Fond noir profond avec dégradés subtils vers violet/magenta. 
+Particules lumineuses violettes dispersées, lignes géométriques subtiles transparentes. 
+Effets de lumière douce diffuse, formes abstraites floues en violet. 
+Style glassmorphism subtil. Ambiance : Futuriste, tech, élégant. 
+Pas de texte, juste fond atmosphérique. Dimensions : 1920x1080px.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 3 - Logo (logo.png)
+───────────────────────────────────────────────────────────────
+Logo minimaliste moderne avec initiales "MS" ou "Mohamed Slim". 
+Design épuré avec éléments tech (lignes de code, circuits, formes géométriques). 
+Couleurs : Violet (#ae00de) et Magenta (#ff00ff) sur fond transparent. 
+Style : Minimaliste, professionnel, tech. Format : PNG transparent, 200x200px.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 4 - HelpDesk AI (helpdesk_ai.jpg)
+───────────────────────────────────────────────────────────────
+Dashboard moderne d'IA pour classification de tickets de support. 
+Interface avec graphiques, statistiques, icônes de tickets flottants. 
+Éléments machine learning (graphiques, courbes, matrices stylisées). 
+Fond sombre avec accents violets et bleus tech. 
+Style : Interface moderne, analytics, AI/ML. 
+Éléments de code ou données visualisées. Dimensions : 1200x800px.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 5 - Iris Prediction (iris_prediction.jpg)
+───────────────────────────────────────────────────────────────
+Visualisation de données machine learning sur dataset Iris. 
+Graphiques de dispersion, courbes de décision, matrices de confusion stylisées. 
+Représentation abstraite/géométrique de fleurs Iris. 
+Fond sombre avec accents violets et verts (couleurs Iris). 
+Éléments de code Python ou formules en transparence. 
+Style : Data science, visualisation, ML moderne. Dimensions : 1200x800px.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 6 - UFood Recipe App (ufood.jpg)
+───────────────────────────────────────────────────────────────
+Application web moderne de recettes intelligentes. 
+Interface mobile/web avec recettes, plats appétissants stylisés. 
+UI moderne : cartes de recettes, filtres, barre de recherche. 
+Icônes d'ingrédients ou cuisine. 
+Fond sombre avec accents violets et oranges chaleureux. 
+Style : App moderne, food tech, interface élégante. Dimensions : 1200x800px.
+
+───────────────────────────────────────────────────────────────
+
+IMAGE 7 - StudyTrack Task Manager (studytrack.jpg)
+───────────────────────────────────────────────────────────────
+Application de gestion de tâches et projets. 
+Dashboard avec listes de tâches, calendrier, graphiques de progression. 
+UI moderne : cartes de tâches, barres de progression, filtres. 
+Icônes de productivité (checkmarks, calendriers, graphiques). 
+Fond sombre avec accents violets et bleus. 
+Visualisation de données (graphiques, analytics). 
+Style : Productivité, organisation, dashboard moderne. Dimensions : 1200x800px.
+
+═══════════════════════════════════════════════════════════════
+
+UTILISATION :
+1. Copie le prompt complet ci-dessus
+2. Colle-le dans ChatGPT, DALL-E, Midjourney ou autre générateur
+3. Pour chaque image, copie individuellement la section correspondante
+4. Ajuste selon les résultats obtenus
+
+═══════════════════════════════════════════════════════════════
+

@@ -1,0 +1,97 @@
+PROMPT COURT POUR GÉNÉRATION D'IMAGES - PORTFOLIO MOHAMED SLIM
+
+═══════════════════════════════════════════════════════════════
+
+1. PHOTO DE PROFIL (aboutme.jpg - 800x800px)
+───────────────────────────────────────────────────────────────
+Portrait professionnel moderne d'un jeune homme étudiant en informatique. 
+Fond sombre avec accents violets subtils, éclairage doux et professionnel. 
+Style tech/casual professionnel, sourire discret et confiant. 
+Légers effets de lumière violette en arrière-plan, particules lumineuses subtiles. 
+Style : Tech, moderne, professionnel mais accessible. 
+Résolution : 800x800px, haute qualité.
+
+═══════════════════════════════════════════════════════════════
+
+2. IMAGE DE FOND HEADER (black_backgroud.jpg - 1920x1080px)
+───────────────────────────────────────────────────────────────
+Fond abstrait moderne pour header de site portfolio. 
+Fond noir profond avec dégradés subtils vers violet/magenta (#ae00de, #ff00ff). 
+Particules lumineuses violettes dispersées, lignes géométriques subtiles en transparence. 
+Effets de lumière douce et diffuse, formes abstraites floues en violet. 
+Style glassmorphism subtil. 
+Ambiance : Futuriste, tech, élégant. 
+Pas de texte, juste un fond atmosphérique. 
+Résolution : 1920x1080px minimum.
+
+═══════════════════════════════════════════════════════════════
+
+3. LOGO (logo.png - 200x200px avec transparence)
+───────────────────────────────────────────────────────────────
+Logo minimaliste et moderne avec initiales "MS" ou "Mohamed Slim". 
+Design épuré avec éléments tech (lignes de code, circuits, formes géométriques). 
+Couleurs : Violet (#ae00de) et Magenta (#ff00ff) sur fond transparent. 
+Style : Minimaliste, professionnel, tech. 
+Format : PNG avec transparence, 200x200px.
+
+═══════════════════════════════════════════════════════════════
+
+4. PROJET 1 - HelpDesk AI (helpdesk_ai.jpg - 1200x800px)
+───────────────────────────────────────────────────────────────
+Dashboard moderne d'IA pour classification de tickets de support. 
+Interface avec graphiques, statistiques, icônes de tickets flottants. 
+Éléments de machine learning (graphiques, courbes, matrices stylisées). 
+Fond sombre avec accents violets et bleus tech. 
+Style : Interface moderne, analytics, AI/ML. 
+Éléments de code ou données visualisées. 
+Résolution : 1200x800px.
+
+═══════════════════════════════════════════════════════════════
+
+5. PROJET 2 - Iris Prediction (iris_prediction.jpg - 1200x800px)
+───────────────────────────────────────────────────────────────
+Visualisation de données machine learning sur dataset Iris. 
+Graphiques de dispersion, courbes de décision, matrices de confusion stylisées. 
+Représentation abstraite/géométrique de fleurs Iris. 
+Fond sombre avec accents violets et verts (couleurs Iris). 
+Éléments de code Python ou formules en transparence. 
+Style : Data science, visualisation, ML moderne. 
+Résolution : 1200x800px.
+
+═══════════════════════════════════════════════════════════════
+
+6. PROJET 3 - UFood Recipe App (ufood.jpg - 1200x800px)
+───────────────────────────────────────────────────────────────
+Application web moderne de recettes intelligentes. 
+Interface mobile/web avec recettes, plats appétissants stylisés. 
+UI moderne : cartes de recettes, filtres, barre de recherche. 
+Icônes d'ingrédients ou cuisine. 
+Fond sombre avec accents violets et oranges chaleureux. 
+Style : App moderne, food tech, interface élégante. 
+Résolution : 1200x800px.
+
+═══════════════════════════════════════════════════════════════
+
+7. PROJET 4 - StudyTrack Task Manager (studytrack.jpg - 1200x800px)
+───────────────────────────────────────────────────────────────
+Application de gestion de tâches et projets. 
+Dashboard avec listes de tâches, calendrier, graphiques de progression. 
+UI moderne : cartes de tâches, barres de progression, filtres. 
+Icônes de productivité (checkmarks, calendriers, graphiques). 
+Fond sombre avec accents violets et bleus. 
+Visualisation de données (graphiques, analytics). 
+Style : Productivité, organisation, dashboard moderne. 
+Résolution : 1200x800px.
+
+═══════════════════════════════════════════════════════════════
+
+STYLE GLOBAL POUR TOUTES LES IMAGES :
+• Thème sombre (noir profond)
+• Accents violets (#ae00de) et magenta (#ff00ff)
+• Style moderne, tech, professionnel
+• Effets de lumière subtils
+• Glassmorphism et dégradés
+• Haute résolution, net, professionnel
+
+═══════════════════════════════════════════════════════════════
+

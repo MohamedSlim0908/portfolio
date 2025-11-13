@@ -1,0 +1,16 @@
+# Fichiers à ignorer
+.DS_Store
+*.log
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers de documentation temporaires (optionnel - vous pouvez les garder)
+# PROMPT_*.txt
+# PROMPT_*.md
+# GUIDE_*.html
+# NOMS_FICHIERS_IMAGES.txt
+

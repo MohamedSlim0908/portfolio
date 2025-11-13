@@ -1,0 +1,30 @@
+{
+  "proj1": {
+    "title": "HelpDesk AI – Ticket Classification and Routing",
+    "skills": "Python, scikit-learn, Pandas, FastAPI, Docker",
+    "description": "• Built a machine learning pipeline to classify support tickets by topic and priority using TF-IDF and logistic regression.\n• Cleaned and labeled a dataset of ticket messages, then evaluated the model with accuracy, precision, recall, and F1-score.\n• Exposed the model through a REST API (FastAPI) that returns predicted category and confidence for each new ticket.",
+    "image": "image/helpdesk_ai.jpg",
+    "link": "https://github.com/MohamedSlim0908"
+  },
+  "proj2": {
+    "title": "Iris Prediction",
+    "skills": "Python, scikit-learn, Pandas, Matplotlib, Jupyter",
+    "description": "• Implemented and compared several supervised learning models (Logistic Regression, k-NN, SVM) on the Iris dataset.\n• Performed data preprocessing (train/test split, normalization) and evaluated models using accuracy and confusion matrix.\n• Visualized decision boundaries and feature relationships (petal length/width, sepal length/width) to interpret model behavior.",
+    "image": "image/iris_prediction.png",
+    "link": "https://github.com/MohamedSlim0908"
+  },
+  "proj3": {
+    "title": "UFood – Intelligent Menu & Recipe Web App",
+    "skills": "React, Node.js, Express, PostgreSQL, REST API",
+    "description": "• Implemented a full-stack web app where users browse, search, and filter recipes by ingredients, category, and difficulty.\n• Designed REST APIs for recipes, users, and favorites, with data stored in PostgreSQL.\n• Added a simple recommendation logic (content-based similarity on ingredients/tags) to suggest related recipes.",
+    "image": "image/ufood.jpg",
+    "link": "https://github.com/MohamedSlim0908"
+  },
+  "proj4": {
+    "title": "StudyTrack – Task & Project Manager (Web)",
+    "skills": "TypeScript, React, Node.js, PostgreSQL",
+    "description": "• Built a task manager that supports CRUD operations, filtering by status/deadline, and basic analytics (tasks per project).\n• Implemented input validation on both frontend and backend, and structured the code using reusable components and services.\n• Used Git/GitHub for version control, branches, and pull requests to simulate team collaboration.",
+    "image": "image/studytrack.png",
+    "link": "https://github.com/MohamedSlim0908"
+  }
+}

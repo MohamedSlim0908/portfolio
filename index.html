@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mohamed Slim - Portfolio</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/450cb02be2.js" crossorigin="anonymous"></script>
+</head>
+
+<div id="info-card-experiences">
+    <div class="card-content experience-content">
+        <div class="card-header">
+            <h2 id="card-title"></h2>
+            <p id="card-date" class="date-range"></p>
+        </div>
+        <p id="card-company" class="company-name"></p>
+        <p id="card-description" class="description"></p>
+    </div>
+</div>
+
+<div id="info-card-projects">
+    <div class="card-content project-content">
+        
+        <h2 id="project-title" class="project-title"></h2>
+        <img id="project-image" class="project-image" src="" alt="Project Screenshot">
+
+        <p id="project-skills" class="project-skills"></p>
+        <p id="project-description" class="description"></p>
+
+        <div class="social-icons">
+            <a id="project-link" class="icon-link" href="#" target="_blank">
+                <i class="bx bxl-github"></i>
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<body>
+
+    <nav id="navbar">
+        <div class="container">
+            <img src="image/logo.png" class="logo">
+            <ul id="side-menu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#Experiences">Experience</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </div>
+    </nav>
+
+    <div id="header">
+        <div class="container">
+            <div class="header-text">
+                <p>Transforming Ideas Into Digital Reality</p>
+                <h1>Hi, I'm <span>Mohamed Slim</span><br></h1>
+                <h2>Where <span>algorithms</span> meet <span>innovation</span>, and every line of code tells a <span>story</span>.</h2>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="about">
+        <div class="container">
+            <div class ='row'>
+                <div class="column1">
+                    <img src="image/aboutme.png">
+                </div>
+                <div class="column2">
+                    <h1>About Me</h1>
+                    <p>I'm a Computer Science student at Laval University, passionate about building full-stack web applications, machine learning systems, and AI-powered tools. 
+                        What excites me most about these projects is the constant challenge of solving new problems. 
+                        I thrive on tackling difficult tasks, and that rush of satisfaction after cracking a tough issue
+                        keeps me motivated to push forward, project after project.</p>
+                    <div class="social-icons">
+                        <a class='icon-link' href="https://www.linkedin.com/in/mohamed-slim-026023293">
+                            <i class="bx bxl-linkedin-square"></i>
+                        </a>
+                        <a class='icon-link' href="https://github.com/MohamedSlim0908">
+                            <i class="bx bxl-github"></i>
+                        </a>
+                        <a class='btn-link' href="#Contact" >Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="Experiences">
+        <div class="container">
+            <h1>Experiences</h1>
+            <div class="experiences-list">
+                <div class="experience-card" data-id="exp1">
+                    <i class="fa-solid fa-briefcase fa-beat-fade" style="color: #ffffff;"></i>
+                    <h2>Administrative Technician</h2>
+                    <p>Handle and track client files in a regulated environment, ensuring data quality and traceability. 
+                        Communicate with clients to resolve complex requests and meet strict deadlines.</p>
+                </div>
+                <div class="experience-card" data-id="exp2">
+                    <i class="fa-solid fa-code fa-beat-fade" style="color: #ffffff;"></i>
+                    <h2>Web Developer Intern</h2>
+                    <p>Assisted in developing a product showcase website for GNSS/GPS and topography equipment. 
+                        Learned web development basics and collaborated with senior developers.</p>
+
+                </div>
+                <div class="experience-card" data-id="exp3">
+                    <i class="fa-solid fa-graduation-cap fa-beat-fade"></i>
+                    <h2>B.Sc. in Computer Science</h2>
+                    <p>Computer Science student at Laval University with coursework in web development, 
+                        data structures, algorithms, machine learning, and software engineering.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Projects">
+        <div class="container">
+            <h1>Projects</h1>
+            <div class="projects-list" id="projects-list">
+                <div class="work">
+                    <img src="image/helpdesk_ai.jpg">
+                    <div class="layer">
+                        <h3>HelpDesk AI – Ticket Classification</h3>
+                        <p>Built a machine learning pipeline to classify support tickets by topic and priority using TF-IDF and logistic regression. 
+                            Exposed the model through a REST API (FastAPI) that returns predicted category and confidence for each new ticket.</p>
+                        <a href="javascript:void(0)" class="project-card" data-id="proj1"><i class="fa-solid fa-arrow-up-right-from-square fa-beat-fade"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="image/iris_prediction.png">
+                    <div class="layer">
+                        <h3>Iris Prediction</h3>
+                        <p>Implemented and compared several supervised learning models (Logistic Regression, k-NN, SVM) on the Iris dataset. 
+                            Performed data preprocessing and evaluated models using accuracy and confusion matrix. 
+                            Visualized decision boundaries and feature relationships to interpret model behavior.</p>
+                        <a href="javascript:void(0)" class="project-card" data-id="proj2"><i class="fa-solid fa-arrow-up-right-from-square fa-beat-fade"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="image/ufood.jpg">
+                    <div class="layer">
+                        <h3>UFood – Recipe Web App</h3>
+                        <p>Implemented a full-stack web app where users browse, search, and filter recipes by ingredients, category, and difficulty. 
+                            Designed REST APIs for recipes, users, and favorites, with data stored in PostgreSQL. 
+                            Added recommendation logic to suggest related recipes.</p>
+                        <a href="javascript:void(0)" class="project-card" data-id="proj3"><i class="fa-solid fa-arrow-up-right-from-square fa-beat-fade"></i></a>
+                    </div>
+                </div>
+
+                
+                <div class="work more-project">
+                    <img src="image/studytrack.png">
+                    <div class="layer">
+                        <h3>StudyTrack – Task Manager</h3>
+                        <p>Built a task manager that supports CRUD operations, filtering by status/deadline, and basic analytics (tasks per project). 
+                            Implemented input validation on both frontend and backend, and structured the code using reusable components and services. 
+                            Used Git/GitHub for version control, branches, and pull requests to simulate team collaboration.</p>
+                        <a href="javascript:void(0)" class="project-card" data-id="proj4"><i class="fa-solid fa-arrow-up-right-from-square fa-beat-fade"></i></a>
+                    </div>
+                </div>
+
+                       
+            </div>
+            <a href="javascript:void(0)" class="btn" id="see-more-btn">See More</a>
+        </div>
+    </div>
+
+
+    <div id="Contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-column1">
+                    <h1>Contact Me</h1>
+                    <p><i class="fa-regular fa-paper-plane fa-beat-fade"></i>  mohamed.slim.2@ulaval.ca</p>
+                    <p><i class="fa-solid fa-phone fa-beat-fade"></i>  +1 514 627 7531</p>
+                    <p><i class="fa-solid fa-location-dot fa-beat-fade"></i>  Québec, QC</p>
+                </div>
+                <div class="contact-column2">
+                    <form action="https://formspree.io/f/movdrlzy" method="POST">
+                        <input type="text" name="name" placeholder="Name" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <textarea name="message" rows="6" placeholder="Message"></textarea>
+                        <button type="submit" class="btn btn1">Submit</button>
+                    </form>
+                    <div id="form-status"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+        
+
+<script>
+    var sideMenu = document.getElementById('side-menu')
+
+    function openmenu(){
+        sideMenu.style.right = 0
+    }
+
+    function closemenu(){
+        sideMenu.style.right = '-150px'
+    }
+</script>
+
+<script>
+    fetch('data/experiences.json')
+        .then(res => res.json())
+        .then(data => {
+        document.querySelectorAll('.experience-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const id = card.dataset.id;
+                const exp = data[id];
+
+                document.getElementById("card-title").innerText = exp.title;
+                document.getElementById("card-date").innerText = exp.date;
+                document.getElementById("card-company").innerText = exp.company;
+                document.getElementById("card-description").innerHTML = exp.description.replace(/\n/g, '<br>');
+                document.getElementById("info-card-experiences").style.display = "flex";
+            });
+        });
+        });
+
+    document.getElementById('info-card-experiences').addEventListener('click', function (event) {
+        const content = this.querySelector('.card-content');
+        if (!content.contains(event.target)) {
+            closeCard();
+        }
+    });
+
+    function closeCard() {
+        document.getElementById("info-card-experiences").style.display = "none";
+    }
+</script>
+
+<script>
+    fetch('data/experiences.json')
+        .then(res => res.json())
+        .then(data => {
+        document.querySelectorAll('.experience-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const id = card.dataset.id;
+                const exp = data[id];
+
+                document.getElementById("card-title").innerText = exp.title;
+                document.getElementById("card-date").innerText = exp.date;
+                document.getElementById("card-company").innerText = exp.company;
+                document.getElementById("card-description").innerHTML = exp.description.replace(/\n/g, '<br>');
+                document.getElementById("info-card-experiences").style.display = "flex";
+            });
+        });
+        });
+
+    document.getElementById('info-card-experiences').addEventListener('click', function (event) {
+        const content = this.querySelector('.card-content');
+        if (!content.contains(event.target)) {
+            closeCard();
+        }
+    });
+
+    function closeCard() {
+        document.getElementById("info-card-experiences").style.display = "none";
+    }
+</script>
+
+<script>
+    fetch('data/projects.json')
+    .then(res => res.json())
+    .then(data => {
+    document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', () => {
+            const id = card.dataset.id;
+            const proj = data[id];
+
+            document.getElementById("project-title").innerText = proj.title;
+            document.getElementById("project-skills").innerText = proj.skills;
+            document.getElementById("project-description").innerHTML = proj.description.replace(/\n/g, '<br>');
+            document.getElementById("project-image").src = proj.image;
+            document.getElementById("project-image").alt = `${proj.title} screenshot`;
+            document.getElementById("project-link").href = proj.link;
+            document.getElementById("info-card-projects").style.display = "flex";
+        });
+    });
+    });
+    document.getElementById('info-card-projects').addEventListener('click', function (event) {
+        const content = this.querySelector('.project-content');
+        if (!content.contains(event.target)) {
+            closeProjectCard();
+        }
+    });
+
+  function closeProjectCard() {
+    document.getElementById("info-card-projects").style.display = "none";
+  }
+</script>
+       
+<script>
+    document.getElementById('see-more-btn').addEventListener('click', function () {
+        const list = document.getElementById('projects-list');
+        const overlay = document.getElementById('blur-overlay');
+
+        const isExpanded = list.classList.toggle('expanded');
+        this.textContent = isExpanded ? "See Less" : "See More";
+    });
+</script>
+
+<script>
+  window.onbeforeunload = () => {
+    for (const form of document.getElementsByTagName('form')) {
+      form.reset();
+    }
+  };
+</script>
+
+
+
+    
+</body>
+</html>
